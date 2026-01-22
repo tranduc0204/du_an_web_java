@@ -1,0 +1,6 @@
+com\ducweb\api\BuildingAPI.class
+com\ducweb\Beans\ErrorResponseDTO.class
+com\ducweb\customexception\FieldRequiredException.class
+com\ducweb\controllerAdvice\ControllerAdvisor.class
+com\ducweb\Application.class
+com\ducweb\Beans\BuildingDTO.class
